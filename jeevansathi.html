@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <meta name="author" content="Basith">
+          <meta name="description" content="Jeevansathi Website Clone - A responsive matrimony website frontend project created by Basith using HTML, CSS and JavaScript.">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" 
+           integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" 
+           crossorigin="anonymous" referrerpolicy="no-referrer" />
+          <title>Livosys Task</title>
+          <link rel="stylesheet" href="jeevansathi.css">
+</head>
+<body>
+     <!--HEADER-->
+      <header>
+    <div class="container">
+
+        <a href="#">
+            <img src="/images/logo.jpg" alt="Jeevansathi Logo" class="logo">
+        </a>
+
+        <!-- Hamburger Button -->
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Navigation -->
+        <nav id="nav-menu">
+            <a href="#">BROWSE PROFILE BY <i class="fas fa-caret-down"></i></a>
+            <a href="#">SEARCH <i class="fas fa-caret-down"></i></a>
+            <a href="#">HELP</a>
+            <a href="#">LOGIN</a>
+            <a href="#" class="register-free">REGISTER FREE</a>
+        </nav>
+
+    </div>
+</header>
+          <!-- SECTION-1 -->
+          <main>
+          <section class="banner-container">
+               <div class="container">
+               <div class="left-section">
+               <h1>Now, chat for free!</h1>
+               <p>Finding your perfect match just became easier</p>
+               </div>
+
+               <div class="right-section">
+               <form action="" autocomplete="off">
+             <div class="form-top">
+
+        <label for="profile">Create Profile For</label><br>
+        <select id="profile" name="profile" required>
+            <option value="">Select</option>
+            <option value="myself">Myself</option>
+            <option value="son">Son</option>
+            <option value="daughter">Daughter</option>
+            <option value="brother">Brother</option>
+            <option value="sister">Sister</option>
+            <option value="friend">Friend</option>
+            <option value="relative">Relative</option>
+        </select><br>
+
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="someone@example.com" required><br>
+
+        <label for="mobile">Mobile No.</label><br>
+        <input type="tel" id="mobile" name="mobile"
+               placeholder="+91 Mobile Number"
+               pattern="[0-9+ ]{10,15}" required><br>
+
+        <label for="password">Create Password</label><br>
+        <input type="password" id="password" name="password"
+               placeholder="Create Password"
+               minlength="8" required>
+
+    </div>
+
+<div class="form-bottom">
+
+    <label class="check-row">
+    <input type="checkbox" name="terms" required>
+    <span>
+        I agree to the Terms & Conditions and Privacy Policy
+    </span>
+</label>
+
+<label class="check-row">
+    <input type="checkbox" name="offers">
+    <span>
+        Receive emails on latest offers & membership perks
+    </span>
+</label>
+
+    <button type="submit">Register for Free</button>
+
+    <h6>Manage your contact & profile privacy settings, anytime!</h6>
+
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- SECTION-2 -->
+          <section class="section-2">
+               <div class="part-1">
+               <div class="heading-container">
+               <p>MORE THAN 25 YEARS OF</p>
+               <h2>Bringing People <span>Together</span></h2>
+               </div>
+
+               <div class="profiles-container">
+               <div class="box">
+               <div class="box-icons">
+               <img src="/images/group.png" alt="">
+               </div>
+               <div class="box-info">
+               <h4>100% Screened Profiles</h4>
+               <p>Search by location, community, profession & more from lakhs of active profiles</p>
+               </div>
+               </div>
+
+               <div class="box">
+               <div class="box-icons">
+               <img src="/images/person.png" alt="">
+               </div>
+               <div class="box-info">
+               <h4>Verifications by Personal Visit</h4>
+               <p>Special listing for profiles verified by our agents through personal visits</p>
+               </div>
+               </div>
+
+               <div class="box">
+               <div class="box-icons">
+               <img src="/images/privacy.png" alt="">
+               </div>
+               <div class="box-info">
+               <h4>Control over Privacy</h4>
+               <p>Restrict unwanted access<br> to contact details & photos/videos</p>
+               </div>
+               </div>                  
+               </div>
+
+               <div class="part-2">
+               <div class="left-and-right">
+               <div class="left-section-2">
+               <div class="heading-container-2">
+               <p class="p2">MEET FROM HOME</p>
+               <h2>Impress them Over the <span>Distance</span></h2>
+               </div>
+               <div class="info">
+               <h4>Jeevansathi Match Hour</h4>
+               <p>Register to join an online event to connect with<br>members of your community in a short time</p>
+               </div>
+               <div class="info">
+               <h4>Voice & Video Calling</h4>
+               <p>Enjoy secure conversation using our voice & video<br>calling services without revealing your number</p>
+               </div>
+               <div class="info">
+               <h4>Introducing Video Profiles</h4>
+               <p>Stand out amongst others and engage faster!<br> Introduce yourself by adding a video to your profile</p>
+               </div>
+               </div>
+               <div class="right-section-2">
+               <div class="image-section">
+               <img src="/images/match.svg" alt="">
+               </div>
+               <div class="image-section">
+               <img src="/images/videocall.svg" alt="">
+               </div>
+               <div class="image-section">
+               <img src="/images/video-profile.svg" alt="">
+               </div>
+               </div>
+               </div>
+               </div>
+
+               <div class="part-3">
+               <div class="heading-container-3">
+               <p>THREE SIMPLE STEPS TO</p>
+               <h2>Find the <span>One for You</span></h2>
+               </div>
+
+               <div class="card-container">
+               <div class="card">
+               <div class="card-images">
+               <img src="/images/1.jpeg" alt="">
+               </div>
+               <div class="card-info">
+               <P><span>01.</span> Define Your Partner Preferences</P>
+               </div>
+               </div>
+     
+               <div class="card">
+               <div class="card-images">
+               <img src="/images/2.jpeg" alt="">
+               </div>
+               <div class="card-info">
+               <P><span>02.</span> Browse Profiles</P>
+               </div>
+               </div>
+     
+               <div class="card">
+               <div class="card-images">
+               <img src="/images/3.jpeg" alt="">
+               </div>
+               <div class="card-info">
+               <P><span>03.</span> Send Interests & Connect</P>
+               </div>
+               </div>  
+               </div>
+               <div class="get-button">
+               <button type="button">Get Started</button>
+               </div>
+               </div>
+
+               <div class="part-4">
+               <div class="heading-container-4">
+               <h2><span>Membership </span>Plans</h2>
+               <p>Upgrade your plan as per your customized requirements. With a paid membership, you can seamlessly connect with your prospects and get more responses. Here are some key benefits:</p>
+               </div>
+
+               <div class="left-and-right">
+               <div class="left-section-3">
+               <div class="free-card">
+               <h4>Free</h4>
+               <p class="black-p"><img src="/images/pink-check.png" alt="">Browse Profiles</p>
+               <p class="black-p"><img src="/images/pink-check.png" alt="">Shortlist & Send Interest</p>
+               <p class="black-p"><img src="/images/pink-check.png" alt="">Message & chat with unlimited users</p>
+               <p><img src="/images/cross.png" alt="">Get up to 3x more matches daily</p>
+               <p><img src="/images/cross.png" alt="">Unlock access to advanced search</p>
+               <p><img src="/images/cross.png" alt="">View contact details</p>
+               <p><img src="/images/cross.png" alt="">Make unlimited voice and video calls</p>
+               <p><img src="/images/cross.png" alt="">Get 3 free Spotlight</p>
+               <div class="free-button">
+               <button type="button">Register Free</button>
+               </div>
+               </div>
+               </div>
+
+               <div class="right-section-3">
+               <div class="paid-card">
+               <h4>Paid</h4>
+               <p><img src="/images/white-check.png" alt="">Browse Profiles</p>
+               <p><img src="/images/white-check.png" alt="">Shortlist & Send Interest</p>
+               <p><img src="/images/white-check.png" alt="">Message & chat with unlimited users</p>
+               <p><img src="/images/white-check.png" alt="">Get up to 3x more matches daily</p>
+               <p><img src="/images/white-check.png" alt="">Unlock access to advanced search</p>
+               <p><img src="/images/white-check.png" alt="">View contact details</p>
+               <p><img src="/images/white-check.png" alt="">Make unlimited voice and video calls</p>
+               <p><img src="/images/white-check.png" alt="">Get 3 free Spotlights</p>
+               <div class="paid-button">
+               <button type="button">Browse Membership Plans</button>
+               </div>
+               </div>
+               </div>
+               </div>
+               <div class="background">
+               <p></p>
+               </div>              
+               </div>
+
+               <div class="part-5">
+               <div class="heading-container-5">
+               <p class="image-p">PERSONALISED MATCH-MAKING SERVICE</p>     
+               <h2>Introducing <span>Exclusive</span></h2>
+               <button type="button">EXCLUSIVE</button>
+               </div>
+               <div class="card-container-2">
+               <div class="info">
+               <h5>Meet Your Relationship Manager</h5>
+               <p>Connect with our highly experienced advisor who manages your profile.</p>
+               </div>
+               <div class="info">
+               <h5>Communicate Your Preferences</h5>
+               <p>Consultation to understand your expectations in a prospective partner.</p>
+               </div>
+               <div class="info">
+               <h5>Choose From Handpicked Profiles</h5>
+               <p>We shortlist profiles matching your criteria for offline interactions</p>
+               </div>
+               </div>
+               </div>
+
+               <div class="part-6">
+               <div class="heading-container-6">
+               <p class="bride-p">LAKHS OF HAPPY COUPLES</p>    
+               <h2>Matched by <span>Jeevansathi</span></h2>
+               </div>
+               <div class="card-container-3">
+               <div class="bride-cards">
+               <img src="/images/bride1 (1).jpeg" alt="">
+               <div class="bride-info">
+               <h1>Siddharth & Reema</h1>
+               <p>MARRIAGE DATE:</p>
+               <p>04 December 2020</p>
+               </div>
+               </div>
+               <div class="bride-cards">
+               <img src="/images/bride1 (2).jpeg" alt="">
+               <div class="bride-info">
+               <h1>Aman & Pooja</h1>
+               <p>MARRIAGE DATE:</p>
+               <p>01 January 2021</p>
+               </div>
+               </div>
+               <div class="bride-cards">
+               <img src="/images/bride1 (3).jpeg" alt="">
+               <div class="bride-info">
+               <h1>Nakul & Heena</h1>
+               <p>MARRIAGE DATE:</p>
+               <p>28 November 2022</p>
+               </div>
+               </div>
+               </div>
+               </div>
+
+               
+               <div class="part-7-left-and-right">
+               <div class="left-section-4">
+               <div class="para-section">
+               <p class="para-1">STAY CONNECTED WITH</p>    
+               <h2>Jeevansathi Apps</h2>
+               <p class="para-2">Access quick and simple search, instant updates and a great user experience on your phone.Download our apps rated best in the online matrimony segments</p>
+               </div>
+               <div class="download-icons">
+               <img src="/images/appstore (1).svg" alt="">
+               <img src="/images/appstore (2).svg" alt="">
+               <div class="click-here">
+               <p><a href="">Click here</a> to view more about Apps</p>
+               </div>
+               </div>
+               </div>
+               <div class="right-section-4">
+               <img src="/images/phone.png" alt="">
+               </div>
+               </div>
+
+               <div class="part-8">
+               <div class="heading-container-7">
+               <p>BROWSE</p>    
+               <h2><span>Matrimonial</span> Profiles by</h2>
+               </div>
+               <div class="browse-profiles">
+               <a href="#">Mother Tongue</a>
+               <a href="#">Caste</a>
+               <a href="#">Religion</a>
+               <a href="#">City</a>
+               <a href="#">Occupation</a>
+               <a href="#">State</a>
+               <a href="#">NRI</a>
+               <a href="#">College</a>
+               </div>
+               </div>
+
+               <div class="part-9">
+               <div class="js-logo">
+               <img src="/images/logo-2.jpeg" alt="">
+               </div>
+               <div class="jeevansathi-details">
+               <p>Jeevansathi.com is one of the leading and most trusted matrimony websites in India. Making happy marriages happen since 1998, Jeevansathi understands the importance of choosing the right partner for marriage, especially in the Indian cultural setup. It believes in providing the most secure and convenient matchmaking experience to all its members by ensuring 100% screening,exclusive privacy options, photo protection features and verification of phone numbers and more information. While the online matrimonial site connects millions of people directly, Jeevansathi also maintains a dedicated Customer Care team and offers offline Match Point Centers across the country, for deeper and personal interaction with prospective brides, grooms and /or families.</p>
+               </div>
+               <div class="note">
+               <p>Please note: Jeevansathi is only meant for users with a bonafide intent to enter into a matrimonial alliance and is not meant for users interested in dating only. Jeevansathi platform should not be used to post any obscene material, such actions may lead to permanent deletion of the profile used to upload such content.</p>
+               </div>
+               </div>
+          </div>
+          </section>
+          </main>
+
+           <footer class="footer">
+               <div class="footer-container">
+               <div class="footer-row">   
+               <div class="footer-col">
+               <h4>Explore</h4>
+               <ul>
+               <li><a href="#">Home</a></li>
+               <li><a href="#">Advance search</a></li>
+               <li><a href="#">Success stories</a></li>
+               <li><a href="#">Sitemap</a></li>
+               <li><a href="#">Create Horoscope</a></li>
+               </ul>
+               </div>
+                               
+               <div class="footer-col">
+               <h4>Services</h4>
+               <ul>
+               <li><a href="#">Membership Options</a></li>
+               <li><a href="#">Careers</a></li>
+               </ul>
+               </div>
+               
+               <div class="footer-col">
+               <h4>Help</h4>
+               <ul>
+               <li><a href="#">Contact Us</a></li>
+               <li><a href="#">Jeevansathi centers(32)</a></li>
+               </ul>
+               </div>
+               
+               <div class="footer-col">
+               <h4>Legal</h4>
+               <ul>
+               <li><a href="#">About Us</a></li>
+               <li><a href="#">Fraud Alert</a></li>
+               <li><a href="#">Terms of Use</a></li>
+               <li><a href="#">3rd party Terms of Use</a></li>
+               <li><a href="#">Privacy Policy</a></li>
+               <li><a href="#">Cookie Policy</a></li>
+               <li><a href="#">Privacy Features</a></li>
+               <li><a href="#">Summons/Notices</a></li>
+               <li><a href="#">Grievances</a></li>
+               </ul>
+               </div>
+               </div>    
+               </div>
+               
+               <div class="footer-left-and-right">
+               <div class="footer-left">
+               <h4>App available on</h4>
+               <a href="#"><i class="fa-brands fa-google-play" style="color: #ffffff;"></i></a>
+               <a href="#"><i class="fa-brands fa-apple" style="color: #ffffff;"></i></a>
+               </div>
+               <div class="footer-right">
+               <h4>Follow us on</h4>
+               <a href="#"><i class="fa-brands fa-square-facebook" style="color: #ffffff;"></i></a>
+               <a href="#"><i class="fa-brands fa-twitter" style="color: #ffffff;"></i></a>
+               <a href="#"><i class="fa-brands fa-instagram" style="color: #ffffff;"></i></a>
+               </div>
+               </div>
+               <!-- Developer Credit -->
+               <div class="developer-credit">
+               <p>Designed & Developed by <strong>Basith KT</strong></p>
+               <p>Jeevansathi Website Clone | Educational Project</p>
+</div>
+          </footer>
+
+          <script src="jeevansathi.js"></script>
+</body>
+</body>
+</html> 
