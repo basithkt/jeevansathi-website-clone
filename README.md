@@ -21,23 +21,6 @@ The goal is to recreate the website's layout, design, and user interface using H
 - App download section
 - Responsive footer
 
-## Project Structure
-
-```text
-Jeevansathi-Clone/
-│
-├── index.html
-├── jeevansathi.css
-├── script.js
-├── README.md
-└── images/
-```
-
-## How to Run
-1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
 ## Project Type
 Frontend Clone Project
 
